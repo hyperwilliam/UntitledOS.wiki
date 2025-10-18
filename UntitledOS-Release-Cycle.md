@@ -2,7 +2,7 @@
 ## Here Is The Release Cycle For UntitledOS
 
 Release Cycle
-* 1st Stage, Pre-Alpha. The Starting Point For Our Betas
+* 1st Stage, Pre-Alpha. The Starting Point For Our Prototypes
 * 2nd Stage, Alpha. We Consider Our OS Alpha When We Can Use Some Sort Of Version Command (This Requires Us To Have A Way To Enter Commands.)
 * 3rd Stage, Beta. This Point Is Reached When Most Changes/Additions Are Added,
 * 4th Stage, Release Canidate. This Is When All Features Are Implemented, And We Have A Userspace
